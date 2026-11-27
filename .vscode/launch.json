@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Flutter Thai Hotline App (Chrome)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "chrome",
+            "program": "lib/main.dart"
+        },
+        {
+            "name": "Flutter Thai Hotline App (Android)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "android",
+            "program": "lib/main.dart"
+        }
+    ]
+}
